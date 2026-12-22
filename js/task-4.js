@@ -4,9 +4,6 @@ function getShippingCost(country) {
     case 'Australia':
       price = 170;
       break;
-    case 'Germany':
-      console.log('Sorry, there is no delivery to your country');
-      break;
     case 'China':
       price = 100;
       break;
@@ -16,8 +13,11 @@ function getShippingCost(country) {
     case 'Jamaica':
       price = 120;
       break;
-      s;
+    default:
     case 'Sweden':
+      console.log('Sorry, there is no delivery to your country');
+      break;
+    case 'Germany':
       console.log('Sorry, there is no delivery to your country');
       break;
   }

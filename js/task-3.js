@@ -1,7 +1,7 @@
 function checkForSpam(message) {
   const lowerText = message.toLowerCase();
   if (lowerText.includes('spam') || lowerText.includes('sale')) {
-    return lowerText.includes('spam') || lowerText.includes('sale');
+    return true;
   }
   return false;
 }
