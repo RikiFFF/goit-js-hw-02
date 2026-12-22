@@ -15,11 +15,10 @@ function getShippingCost(country) {
       break;
     default:
     case 'Sweden':
-      console.log('Sorry, there is no delivery to your country');
-      break;
+      return 'Sorry, there is no delivery to your country';
+
     case 'Germany':
-      console.log('Sorry, there is no delivery to your country');
-      break;
+      return 'Sorry, there is no delivery to your country';
   }
   return `Shipping to ${country} will cost ${price} credits`;
 }
