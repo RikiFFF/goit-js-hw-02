@@ -1,8 +1,14 @@
-function getElementWidth(content, padding, border) {
-  const width = content + padding * 2 + border * 2;
-  return width;
+function checkForSpam(message) {
+  const lowerText = message.toLowerCase();
+  if (lowerText.includes('spam') || lowerText.includes('sale')) {
+    return lowerText.includes('spam') || lowerText.includes('sale');
+  }
+  return false;
 }
-
-console.log(getElementWidth(50, 8, 4)); // 74
-console.log(getElementWidth(60, 12, 8.5)); // 101
-console.log(getElementWidth(200, 0, 0)); // 200
+console.log(checkForSpam('Latest technology news')); // false
+console.log(checkForSpam('JavaScript weekly newsletter')); // false
+console.log(checkForSpam('Get best sale offers now!')); // true
+console.log(checkForSpam('Amazing SalE, only tonight!')); // true
+console.log(checkForSpam('Trust me, this is not a spam message')); // true
+console.log(checkForSpam('Get rid of sPaM emails. Our book in on sale!')); // true
+console.log(checkForSpam('[SPAM] How to earn fast money?')); // true
